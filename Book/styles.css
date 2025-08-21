@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.container {
+    max-width: 800px;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 200px;
+    }
+}
